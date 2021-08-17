@@ -20,5 +20,3 @@ Na Kazotti, você encontrará uma variedade de itens extraordinários, tais como
 > Estudante de Ciência da Computação no Mackenzie. 💻 <br/>
 > Interesse na área de Desenvolvimento de Jogos. 🎮 <br/>
 > TRUCO!, lolzeiro e otaku raíz. 💖🃏 <br/>
-
-***
