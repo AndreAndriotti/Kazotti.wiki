@@ -21,3 +21,4 @@ Na Kazotti, você encontrará uma variedade de itens extraordinários, tais como
 > Interesse na área de Desenvolvimento de Jogos. 🎮 <br/>
 > TRUCO!, lolzeiro e otaku raíz. 💖🃏 <br/>
 
+***
