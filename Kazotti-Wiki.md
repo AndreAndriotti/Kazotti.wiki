@@ -1,15 +1,23 @@
 # Sobre:
-Projeto de software para venda online de produtos do Universo Geek.
+Projeto de software para venda online de produtos do Universo Geek. <br/>
+Na Kazotti, você encontrará uma variedade de itens extraordinários, tais como:
+* Camisetas temáticas
+* Action Figures
+* Posters
+* Jogos
+* Mangás
+* Livros
+* Acessórios
 
 ***
 
 # Integrantes:
 ## André Philipe Andriotti de Moraes
-- Lindo.
-- Gostosão.
-- É o cara!
+> Estudante de Ciência da Computação no Mackenzie. 💻 <br/>
+> Interesse na área de Desenvolvimento de Jogos. 🎮 <br/>
+> Gamer, pianista e otaku nas horas vagas. 💖🎹 <br/>
 ## Gabriel Kazuiti Aiura
-- Sushi.
-- Gostosão.
-- Lolzero.
+> Estudante de Ciência da Computação no Mackenzie. 💻 <br/>
+> Interesse na área de Desenvolvimento de Jogos. 🎮 <br/>
+> TRUCO!, Lolzeiro e otaku raíz. 💖🃏 <br/>
 
