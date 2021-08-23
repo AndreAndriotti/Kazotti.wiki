@@ -1,6 +1,6 @@
 # Sobre:
 Projeto de software para venda online de produtos do Universo Geek. <br/>
-Na Kazotti, você encontrará uma variedade de itens extraordinários, tais como:
+Na distribuidora Kazotti, você encontrará uma variedade de itens extraordinários, tais como:
 * Camisetas temáticas
 * Action Figures
 * Posters
