@@ -44,3 +44,4 @@ As interações realizadas pela Kazotti estarão centradas na comunicação entr
 ***
 
 ## Fluxograma
+![~ imagem do fluxo de atividades ~](https://drive.google.com/file/d/1mYb_WNKLmK9kJ6KHpezmpMKRZnLEoOFz/view?usp=sharing)
