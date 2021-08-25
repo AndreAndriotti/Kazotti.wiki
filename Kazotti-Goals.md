@@ -1,11 +1,11 @@
 # Objetivos:
 
-
 ## Cenário
 
 A distribuidora Kazotti é responsável pela venda e entrega de produtos do Universo Geek. <br/>
 Nosso estoque conta com diversos fornecedores, proporcionando assim uma variedade de itens, desde action figures a livros de ficção científica!
 
+***
 
 ## Fronteiras
 
@@ -15,6 +15,7 @@ As interações realizadas pela Kazotti estarão centradas na comunicação entr
 * Fornecedor
 * Transportadora
 
+***
 
 ## Atividades
 
@@ -40,5 +41,6 @@ As interações realizadas pela Kazotti estarão centradas na comunicação entr
 
 1. Entrega dos itens solicitados
 
+***
 
 ## Fluxograma
