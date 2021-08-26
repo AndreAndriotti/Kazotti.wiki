@@ -43,5 +43,6 @@ As interações realizadas pela Kazotti estarão centradas na comunicação entr
 
 ***
 
-## Fluxograma
+## Fluxo de Atividades
+
 ![~ imagem do fluxo de atividades ~](https://github.com/AndreAndriotti/Kazotti/blob/main/Kazotti_FluxoDeAtividades.jpg)
