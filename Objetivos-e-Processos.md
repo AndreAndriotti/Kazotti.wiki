@@ -55,3 +55,31 @@ As interações realizadas pela Kazotti estarão centradas na comunicação entr
 ## Fluxo de Casos de Uso
 
 ![~ imagem do fluxo de casos de uso ~](https://github.com/AndreAndriotti/Kazotti/blob/main/Kazotti_FluxoDeCasosDeUso.png)
+
+***
+
+## Dicionário dos Casos de Uso
+
+* _**Realiza pedido:**_ <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;
+O cliente seleciona os produtos disponíveis na loja virtual, escolhe a opção de envio desejada e efetua o pagamento do pedido.
+
+* _**Valida pagamento:**_ <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;
+A Kazotti verifica se o pagamento foi devidamente efetuado e retorna um feedback para o cliente.
+
+* _**Solicita transporte:**_ <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;
+A Kazotti, após validar o pagamento, solicita o transporte escolhido pelo cliente, fornecendo os dados do pedido para o fornecedor e o respectivo transporte.
+
+* _**Gerencia estoque:**_ <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;
+A Kazotti, por meio do fornecedor, realiza a verificação e atualização do pedido no estoque, gerenciando assim a saída e a entrada de produtos.
+
+* _**Confirma separação do pedido:**_ <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;
+O fornecedor, após verificar se o pedido se encontra no estoque, separa o pedido para transporte e confirma a separação na kazotti.
+
+* _**Confirma entrega do pedido:**_ <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;
+O transporte coleta o pedido, separado pelo fornecedor, realiza a entrega do pedido ao cliente e confirma a entrega na kazotti.
