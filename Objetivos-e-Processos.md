@@ -58,7 +58,27 @@ As interações realizadas pela Kazotti estarão centradas na comunicação entr
 
 ***
 
-## Dicionário dos Casos de Uso
+## Dicionário do Fluxo de Casos de Uso
+
+### ~ Atores:
+
+* _**Cliente:**_ <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;
+Solicita o pedido que deseja e o método de entrega por meio da loja virtual, acompanha o estado do seu pedido (confirmado, cancelado, encaminhando, entregue), por fim recebe o pedido.
+
+* _**Kazotti (software):**_ <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;
+Recebe os dados do pedido, calculando o frete a partir do método de entrega selecionado pelo cliente, valida o pagamento para que possa solicitar o encaminhamento do pedido. Por fim, este confirma caso a entrega tenha sido realizada com sucesso ou o pedido tenha sido cancelado. Além disso, atualiza o estoque ao receber o feedback do fornecedor.
+
+* _**Fornecedor:**_ <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;
+Recebe os dados do pedido, verificando assim a disponibilidade do pedido no estoque. Em casos positivos, disponibiliza o pedido para a transportadora e envia um feedback para a Kazotti informando o estado do estoque; já em casos negativos, envia um feedback solicitando o cancelamento do pedido.
+
+* _**Transporte:**_ <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;
+Recebe os dados do pedido, coletando assim o pedido na fornecedora, para que possa realizar a entrega do pedido ao cliente. Então, após concluí-la, envia um feedback à Kazotti confirmando a entrega do pedido.
+
+### ~ Casos de Uso:
 
 * _**Realiza pedido:**_ <br/>
 &nbsp;&nbsp;&nbsp;&nbsp;
