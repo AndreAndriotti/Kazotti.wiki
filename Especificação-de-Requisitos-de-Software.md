@@ -29,6 +29,14 @@
 
 ***
 
+## Histórico de Revisão
+
+| Data | Versão | Descrição | Autor |
+| ---- | ------ | --------- | ----- |
+| 23/09/2021 | 1.0 | Especificação do Cenário | André Philipe Andriotti de Moraes |
+
+***
+
 ## Fluxo Principal
 
 | Ações do Ator                                            | Ações do Sistema                                         |
