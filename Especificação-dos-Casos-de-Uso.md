@@ -1,3 +1,13 @@
+# Regras de Negócio
+
+| Número | Regra de Negócio    |
+| ------ | ------------------- |
+| RN1    | Pedidos só serão enviados para transporte mediante o pagamento <br/> efetuado pelo cliente e a validação pelo sistema da Kazotti. |
+| RN2    | Pedidos com pagamento não validado ou em caso de falta no <br/> estoque serão cancelados e o cliente será informado por e-mail. |
+| RN3    | Dados do pedido do cliente serão compartilhados entre terceiros <br/> para a conclusão do pedido. |
+| RN4    | Fornecedor é responsável pela separação e confirmação da <br/> separação do pedido no sistema da Kazotti. |
+| RN5    | Transporte do pedido é responsável pela entrega e confirmação da <br/> entrega do pedido no sistema da Kazotti. |
+
 # Realiza Pedido
 
 ## Fluxo Principal
