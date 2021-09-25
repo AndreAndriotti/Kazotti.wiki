@@ -79,6 +79,8 @@
 | -------------------------------------------------------- | -------------------------------------------------------- |
 | | 20.	Sistema informa que o pagamento não foi <br/> devidamente realizado. <br/> 21. Sistema libera os produtos reservados para a <br/> compra. <br/> 22. Sistema envia um feedback do estado do pedido <br/> (cancelado) para o e-mail do cliente. |
 
+***
+
 # Caso de Uso: _Solicita Transporte_
 
 > Esta seção diz respeito ao caso de uso "Solicita Transporte" da empresa Kazotti e suas especificações.
