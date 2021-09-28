@@ -48,13 +48,13 @@ As interações realizadas pela Kazotti estarão centradas na comunicação entr
 
 ## Diagrama de Atividades
 
-![~ imagem do diagrama de atividades ~](https://github.com/AndreAndriotti/Kazotti/blob/main/Kazotti_FluxoDeAtividades.png)
+![~ imagem do diagrama de atividades ~](https://github.com/AndreAndriotti/Kazotti/blob/main/Kazotti_DiagramaDeAtividades.png)
 
 ***
 
 ## Diagrama de Casos de Uso
 
-![~ imagem do diagrama de casos de uso ~](https://github.com/AndreAndriotti/Kazotti/blob/main/Kazotti_FluxoDeCasosDeUso.png)
+![~ imagem do diagrama de casos de uso ~](https://github.com/AndreAndriotti/Kazotti/blob/main/Kazotti_DiagramaDeCasosDeUso.png)
 
 ***
 
@@ -108,3 +108,4 @@ O transporte coleta o pedido, separado pelo fornecedor, realiza a entrega do ped
 
 ## Diagrama de Classes
 
+![~ imagem do diagrama de classes ~](https://github.com/AndreAndriotti/Kazotti/blob/main/Kazotti_DiagramaDeClasses.png)
