@@ -46,19 +46,19 @@ As interações realizadas pela Kazotti estarão centradas na comunicação entr
 
 ***
 
-## Fluxo de Atividades
+## Diagrama de Atividades
 
 ![~ imagem do fluxo de atividades ~](https://github.com/AndreAndriotti/Kazotti/blob/main/Kazotti_FluxoDeAtividades.png)
 
 ***
 
-## Fluxo de Casos de Uso
+## Diagrama de Casos de Uso
 
 ![~ imagem do fluxo de casos de uso ~](https://github.com/AndreAndriotti/Kazotti/blob/main/Kazotti_FluxoDeCasosDeUso.png)
 
 ***
 
-## Dicionário do Fluxo de Casos de Uso
+## Dicionário do Diagrama de Casos de Uso
 
 ### ~ Atores:
 
