@@ -48,13 +48,13 @@ As interações realizadas pela Kazotti estarão centradas na comunicação entr
 
 ## Diagrama de Atividades
 
-![~ imagem do fluxo de atividades ~](https://github.com/AndreAndriotti/Kazotti/blob/main/Kazotti_FluxoDeAtividades.png)
+![~ imagem do diagrama de atividades ~](https://github.com/AndreAndriotti/Kazotti/blob/main/Kazotti_FluxoDeAtividades.png)
 
 ***
 
 ## Diagrama de Casos de Uso
 
-![~ imagem do fluxo de casos de uso ~](https://github.com/AndreAndriotti/Kazotti/blob/main/Kazotti_FluxoDeCasosDeUso.png)
+![~ imagem do diagrama de casos de uso ~](https://github.com/AndreAndriotti/Kazotti/blob/main/Kazotti_FluxoDeCasosDeUso.png)
 
 ***
 
@@ -103,3 +103,8 @@ O fornecedor, após verificar se o pedido se encontra no estoque, separa o pedid
 * _**Confirma entrega do pedido:**_ <br/>
 &nbsp;&nbsp;&nbsp;&nbsp;
 O transporte coleta o pedido, separado pelo fornecedor, realiza a entrega do pedido ao cliente e confirma a entrega na kazotti.
+
+***
+
+## Diagrama de Classes
+
