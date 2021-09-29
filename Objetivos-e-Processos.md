@@ -66,7 +66,7 @@ As interações realizadas pela Kazotti estarão centradas na comunicação entr
 &nbsp;&nbsp;&nbsp;&nbsp;
 Solicita o pedido que deseja e o método de entrega por meio da loja virtual, acompanha o estado do seu pedido (confirmado, cancelado, encaminhando, entregue), por fim recebe o pedido.
 
-* _**Kazotti (software):**_ <br/>
+* _**Kazotti:**_ <br/>
 &nbsp;&nbsp;&nbsp;&nbsp;
 Recebe os dados do pedido, calculando o frete a partir do método de entrega selecionado pelo cliente, valida o pagamento para que possa solicitar o encaminhamento do pedido. Por fim, este confirma caso a entrega tenha sido realizada com sucesso ou o pedido tenha sido cancelado. Além disso, atualiza o estoque ao receber o feedback do fornecedor.
 
