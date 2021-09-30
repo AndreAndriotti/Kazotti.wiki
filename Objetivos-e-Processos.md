@@ -109,3 +109,62 @@ O transporte coleta o pedido, separado pelo fornecedor, realiza a entrega do ped
 ## Diagrama de Classes
 
 ![~ imagem do diagrama de classes ~](https://github.com/AndreAndriotti/Kazotti/blob/main/Kazotti_DiagramaDeClasses.png)
+
+***
+
+## Dicionário do Diagrama de Classes
+
+### ~ Classes:
+
+* _**Cliente:**_ <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;
+Atributos: Usuário, E-mail e Senha. <br/> 
+&nbsp;&nbsp;&nbsp;&nbsp;
+Funções: Realiza pedidos.
+
+* _**Fornecedor:**_ <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;
+Atributos: Nome e Tipo de produto. <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;
+Funções: Produz produtos e Contém estoque.
+
+* _**Transporte:**_ <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;
+Atributos: Comissão e Tempo de entrega. <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;
+Funções: Entrega pedidos. <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;
+Generalizações: Transportadora, Uber e Correio.
+
+* _**Pedido:**_ <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;
+Atributos: Código, Valor e Estado. <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;
+Funções: Possui produtos, Solicita pagamento, É Realizado pelo cliente e É Entregue pelo transporte.
+
+* _**Produto:**_ <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;
+Atributos: Marca, Quantidade e Valor Unitário. <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;
+Funções: É Possuído pelo pedido, É Produzido pelo fornecedor e É Armazenado pelo estoque.
+
+* _**ItemDoPedido:**_ <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;
+Atributos: Quantidade e Estado. <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;
+Funções: Classe associativa entre pedido e produto.
+
+* _**Pagamento:**_ <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;
+Atributos: Valor e Estado. <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;
+Funções: É Solicitado pelo pedido. <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;
+Generalizações: Boleto, CartãoCrédito, CartãoDébito, Dinheiro e PIX.
+
+* _**Estoque:**_ <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;
+Atributos: Não possui atributos. <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;
+Funções: Armazena produtos e É Contido pelo fornecedor. <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;
