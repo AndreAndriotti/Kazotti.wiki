@@ -88,11 +88,11 @@
 | Identificador      | UC002          |
 | Nome               | Solicita Transporte |
 | Atores             | Kazotti |
-| Sumário            | Permitir a inicialização do processo de entrega <br/> por parte da fornecedora e entregadora. |
+| Sumário            | Permitir a inicialização do processo de entrega <br/> por parte da transportadora. |
 | Complexidade       | Alta |
 | Regras de Negócio  | RN1, RN3, RN4 e RN5 |
-| Pré-condições      | Validação do pagamento |
-| Pós-condições      | Disponibilidade de estoque  <br/> Disponibilidade da Transportadora |
+| Pré-condições      | Validação do pagamento, confirmação da Disponibilidade de estoque |
+| Pós-condições      | Disponibilidade da Transportadora |
 | Pontos de Inclusão | Não há |
 | Pontos de Extensão | Não há |
 
@@ -102,9 +102,9 @@
 
 | Ações do Ator                                            | Ações do Sistema                                         |
 | -------------------------------------------------------- | -------------------------------------------------------- |
-| 1. Kazotti recebe os dados do pedido. | 2. Sistema confirma o pagamento  <br/> do pedido e inicia o processo de  <br/> solicitação do transporte <br/> 3. Sistema compartilha dados do <br/> pedido com os fornecedores e transportadores. <br/> 4. Sistema computa método de <br/> transporte escolhido pelo cliente.|
-| 5. Kazotti contata o fornecedor para verificar estoque. | 6. Sistema solicita confirmação de <br/> disponibilidade do estoque.|
-| 7. Kazotti recebe o feedback de estoque da fornecedora. | 8. Sistema atualiza os dados do estoque. <br/> 9. Sistema solicita separação do pedido |
+|  | 1. Sistema confirma o pagamento  <br/> do pedido e inicia o processo de  <br/> confirmação do estoque|
+| 2. Kazotti contata o fornecedor para verificar estoque. | 3. Sistema compartilha dados do <br/> pedido com o fornecedor.<br/> 4. Sistema solicita confirmação de <br/> disponibilidade do estoque.|
+| 7. Kazotti recebe o feedback de estoque da fornecedora. | 8. Sistema atualiza os dados do estoque. <br/> 9. Sistema solicita separação do pedido <br/> 4. Sistema computa método de <br/> transporte escolhido pelo cliente.|
 | 10. Kazotti contata a transportadora <br/> selecionada pelo cliente | 11. Sistema solicita a coleta do pedido <br/> 12. Sistema recebe feedback da transportadora <br/> sobre a entrega do pedido. |
 | 13. Kazotti confirma a entrega do pedido. | 14. Sistema envia um comunicado ao cliente  <br/> confirmando a entrega do pedido. |
 
