@@ -104,9 +104,9 @@
 | -------------------------------------------------------- | -------------------------------------------------------- |
 |  | 1. Sistema confirma o pagamento  <br/> do pedido e inicia o processo de  <br/> confirmação do estoque|
 | 2. Kazotti contata o fornecedor para verificar estoque. | 3. Sistema compartilha dados do <br/> pedido com o fornecedor.<br/> 4. Sistema solicita confirmação de <br/> disponibilidade do estoque.|
-| 7. Kazotti recebe o feedback de estoque da fornecedora. | 8. Sistema atualiza os dados do estoque. <br/> 9. Sistema solicita separação do pedido <br/> 4. Sistema computa método de <br/> transporte escolhido pelo cliente.|
-| 10. Kazotti contata a transportadora <br/> selecionada pelo cliente | 11. Sistema solicita a coleta do pedido <br/> 12. Sistema recebe feedback da transportadora <br/> sobre a entrega do pedido. |
-| 13. Kazotti confirma a entrega do pedido. | 14. Sistema envia um comunicado ao cliente  <br/> confirmando a entrega do pedido. |
+| 5. Kazotti recebe o feedback de estoque da fornecedora. | 6. Sistema atualiza os dados do estoque. <br/> 7. Sistema solicita separação do pedido <br/> 8. Sistema computa método de <br/> transporte escolhido pelo cliente.|
+| 9. Kazotti contata a transportadora <br/> selecionada pelo cliente | 10. Sistema solicita a coleta do pedido <br/> 11. Sistema recebe feedback da transportadora <br/> sobre a entrega do pedido. |
+| 12. Kazotti confirma a entrega do pedido. | 13. Sistema envia um comunicado ao cliente  <br/> confirmando a entrega do pedido. |
 
 ***
 
@@ -120,23 +120,23 @@
 | 5. Fornecedor confirma falta de estoque. <br/> | 6. Sistema cancela o pedido. <br/> 7. Sistema contata o cliente relatando o problema <br/> com a disponibilidade do pedido. |
 
 
-#### Fluxo Alternativo – Passo 10 – Indisponibilidade da Transportadora
+#### Fluxo Alternativo – Passo 9 – Indisponibilidade da Transportadora
 
 | Ações do Ator                                            | Ações do Sistema                                         |
 | -------------------------------------------------------- | -------------------------------------------------------- |
-| | 10. Sistema informa o cliente que o método <br/>de transporte escolhido está indisponível. <br/> 11. Sistema apresenta outras opções de transporte disponíveis. |
-| 12. Kazotti contata transportadora diferente | 13. Sistema solicita coleta do pedido. |
+| | 9. Sistema informa o cliente que o método <br/>de transporte escolhido está indisponível. <br/> 10. Sistema apresenta outras opções de transporte disponíveis. |
+| 11. Kazotti contata transportadora diferente | 12. Sistema solicita coleta do pedido. |
 
-#### Fluxo Alternativo – Passo 13 – Falha ao entregar o pedido (ausência do cliente)
-
-| Ações do Ator                                            | Ações do Sistema                                         |
-| -------------------------------------------------------- | -------------------------------------------------------- |
-| | 13. Sistema informa o cliente que a transportadora não  <br/> conseguiu entrar em contato com o cliente <br/> motivo: ausência do cliente. |
-| 14. Kazotti combina nova data de entrega do pedido | 15. Sistema informa o cliente sobre previsão de entrega <br/> 16. Sistema informa a transportadora sobre nova data de entrega. |
-
-#### Fluxo Alternativo – Passo 13 – Falha ao entregar o pedido(dados do cliente incorretos)
+#### Fluxo Alternativo – Passo 12 – Falha ao entregar o pedido (ausência do cliente)
 
 | Ações do Ator                                            | Ações do Sistema                                         |
 | -------------------------------------------------------- | -------------------------------------------------------- |
-| | 13. Sistema informa o cliente sobre problemas <br/> na entrega motivo: o local de entrega <br/> do pedido está incorreto <br/> 14. Sistema solicita correção nos dados do cliente. |
-| 15. Kazotti atualiza dados do pedido e <br/> reenvia para transportadora  | 16. Sistema informa Cliente sobre previsão de entrega.|
+| | 12. Sistema informa o cliente que a transportadora não  <br/> conseguiu entrar em contato com o cliente <br/> motivo: ausência do cliente. |
+| 13. Kazotti combina nova data de entrega do pedido | 14. Sistema informa o cliente sobre previsão de entrega <br/> 15. Sistema informa a transportadora sobre nova data de entrega. |
+
+#### Fluxo Alternativo – Passo 12 – Falha ao entregar o pedido(dados do cliente incorretos)
+
+| Ações do Ator                                            | Ações do Sistema                                         |
+| -------------------------------------------------------- | -------------------------------------------------------- |
+| | 12. Sistema informa o cliente sobre problemas <br/> na entrega motivo: o local de entrega <br/> do pedido está incorreto <br/> 13. Sistema solicita correção nos dados do cliente. |
+| 14. Kazotti atualiza dados do pedido e <br/> reenvia para transportadora  | 15. Sistema informa Cliente sobre previsão de entrega.|
