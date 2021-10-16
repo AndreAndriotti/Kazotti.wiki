@@ -74,10 +74,6 @@ Recebe os dados do pedido, calculando o frete a partir do método de entrega sel
 &nbsp;&nbsp;&nbsp;&nbsp;
 Recebe os dados do pedido, verificando assim a disponibilidade do pedido no estoque. Em casos positivos, disponibiliza o pedido para a transportadora e envia um feedback para a Kazotti informando o estado do estoque; já em casos negativos, envia um feedback solicitando o cancelamento do pedido.
 
-* _**Transporte:**_ <br/>
-&nbsp;&nbsp;&nbsp;&nbsp;
-Recebe os dados do pedido, coletando assim o pedido na fornecedora, para que possa realizar a entrega do pedido ao cliente. Então, após concluí-la, envia um feedback à Kazotti confirmando a entrega do pedido.
-
 ### ~ Casos de Uso:
 
 * _**Realiza pedido:**_ <br/>
@@ -99,10 +95,6 @@ A Kazotti, por meio do fornecedor, realiza a verificação e atualização do pe
 * _**Confirma separação do pedido:**_ <br/>
 &nbsp;&nbsp;&nbsp;&nbsp;
 O fornecedor, após verificar se o pedido se encontra no estoque, separa o pedido para transporte e confirma a separação na kazotti.
-
-* _**Confirma entrega do pedido:**_ <br/>
-&nbsp;&nbsp;&nbsp;&nbsp;
-O transporte coleta o pedido, separado pelo fornecedor, realiza a entrega do pedido ao cliente e confirma a entrega na kazotti.
 
 ***
 
