@@ -55,7 +55,7 @@
 
 | Ações do Ator                                            | Ações do Sistema                                         |
 | -------------------------------------------------------- | -------------------------------------------------------- |
-| 6. Cliente seleciona a opção "Adicionar mais <br/> produtos ao carrinho". | 7. Sistema retorna à página inicial da Kazotti. <br/> 8. Sistema continua no passo 1. |
+| 6. Cliente seleciona a opção "Adicionar produtos". | 7. Sistema retorna à página inicial da Kazotti. <br/> 8. Sistema continua no passo 1. |
 
 #### Fluxo Alternativo – Passo 7 – CEP não encontrado
 
