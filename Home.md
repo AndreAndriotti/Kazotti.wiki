@@ -1,4 +1,4 @@
-
+![~ Kazotti logo ~](https://github.com/AndreAndriotti/Kazotti/blob/main/Kazotti_Logo.png)
 
 # Sobre:
 Projeto de software para venda online de produtos do Universo Geek. <br/>
