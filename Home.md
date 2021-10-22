@@ -3,7 +3,7 @@
 <img src="https://github.com/AndreAndriotti/Kazotti/blob/main/Kazotti_Logo.png" align="left" width="300"> <br/>
 
 Projeto de software para venda online de produtos do Universo Geek. <br/>
-Na distribuidora Kazotti, você encontrará uma variedade de itens extraordinários, tais como:
+Na Kazotti, você encontrará uma variedade de itens extraordinários, tais como:
 
 * Camisetas temáticas
 * Action Figures
