@@ -1,5 +1,5 @@
-# Interface dos Caso de Uso:
+# Caso de Uso: _Realiza Pedido_
 
-## Realiza Pedido:
+## < Página Inicial >
 
 ![Kazotti_Interface_PáginaInicial](https://github.com/AndreAndriotti/Kazotti/blob/main/Kazotti_Interface_P%C3%A1ginaInicial.png)
