@@ -42,9 +42,9 @@
 
 > **Feito por:** _Gabriel Kazuiti Aiura_
 
-## < PopUp do Funcionário >
+## < Menu de Operações >
 
-![Kazotti_Interface_PopUpFuncionário](https://github.com/AndreAndriotti/Kazotti/blob/main/Kazotti_Interface_PopUpFuncion%C3%A1rio.png)
+![Kazotti_Interface_MenuOperações](https://github.com/AndreAndriotti/Kazotti/blob/main/Kazotti_Interface_MenuOpera%C3%A7%C3%B5es.png)
 
 ***
 
@@ -54,6 +54,6 @@
 
 ***
 
-## < Solicita Transporte >
+## < Pedidos >
 
-![Kazotti_Interface_SolicitaTransporte](https://github.com/AndreAndriotti/Kazotti/blob/main/Kazotti_Interface_SolicitaTransporte.png)
+![Kazotti_Interface_Pedidos](https://github.com/AndreAndriotti/Kazotti/blob/main/Kazotti_Interface_Pedidos.png)
