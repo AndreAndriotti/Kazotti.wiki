@@ -160,3 +160,9 @@ Atributos: Não possui atributos. <br/>
 &nbsp;&nbsp;&nbsp;&nbsp;
 Funções: Armazena produtos e É Contido pelo fornecedor. <br/>
 &nbsp;&nbsp;&nbsp;&nbsp;
+
+***
+
+## Diagrama de Sequência
+
+![imagem do diagrama de sequência](https://github.com/AndreAndriotti/Kazotti/blob/main/Kazotti_DiagramaDeSequ%C3%AAncia.png)
