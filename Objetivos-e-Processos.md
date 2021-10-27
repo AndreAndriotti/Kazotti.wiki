@@ -165,4 +165,6 @@ Funções: Armazena produtos e É Contido pelo fornecedor. <br/>
 
 ## Diagrama de Sequência
 
+### Caso de Uso: _Realiza Pedido_
+
 ![imagem do diagrama de sequência](https://github.com/AndreAndriotti/Kazotti/blob/main/Kazotti_DiagramaDeSequ%C3%AAncia.png)
