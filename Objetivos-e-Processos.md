@@ -102,6 +102,8 @@ O fornecedor, após verificar se o pedido se encontra no estoque, separa o pedid
 
 ![~ imagem do diagrama de classes ~](https://github.com/AndreAndriotti/Kazotti/blob/main/Kazotti_DiagramaDeClasses.png)
 
+![~ imagem do diagrama de classes ~](https://github.com/AndreAndriotti/Kazotti/blob/main/Kazotti_DiagramaDeClasses2.png)
+
 ***
 
 ## Dicionário do Diagrama de Classes
@@ -167,4 +169,6 @@ Funções: Armazena produtos e É Contido pelo fornecedor. <br/>
 
 ### Caso de Uso: _Realiza Pedido_
 
-![imagem do diagrama de sequência](https://github.com/AndreAndriotti/Kazotti/blob/main/Kazotti_DiagramaDeSequ%C3%AAncia.png)
+![imagem do diagrama de sequência](https://github.com/AndreAndriotti/Kazotti/blob/main/Kazotti_DiagramaDeSequ%C3%AAncia1.png)
+
+![imagem do diagrama de sequência](https://github.com/AndreAndriotti/Kazotti/blob/main/Kazotti_DiagramaDeSequ%C3%AAncia2.png)
