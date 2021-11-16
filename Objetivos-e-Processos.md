@@ -100,7 +100,7 @@ O fornecedor, após verificar se o pedido se encontra no estoque, separa o pedid
 
 ## Diagrama de Classes
 
-![~ imagem do diagrama de classes ~](https://github.com/AndreAndriotti/Kazotti/blob/main/Kazotti_DiagramaDeClasses.png)
+![~ imagem do diagrama de classes ~](https://github.com/AndreAndriotti/Kazotti/blob/main/Kazotti_DiagramaDeClasses1.png)
 
 ***
 
