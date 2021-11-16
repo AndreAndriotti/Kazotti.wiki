@@ -104,6 +104,12 @@ O fornecedor, após verificar se o pedido se encontra no estoque, separa o pedid
 
 ***
 
+### Caso de Uso: _Realiza Pedido_
+
+![~ imagem do diagrama de classes ~](https://github.com/AndreAndriotti/Kazotti/blob/main/Kazotti_DiagramaDeClasses2.png)
+
+***
+
 ## Dicionário do Diagrama de Classes
 
 ### ~ Classes:
