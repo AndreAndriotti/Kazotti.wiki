@@ -176,3 +176,7 @@ Funções: Armazena produtos e É Contido pelo fornecedor. <br/>
 ![imagem do diagrama de sequência](https://github.com/AndreAndriotti/Kazotti/blob/main/Kazotti_DiagramaDeSequ%C3%AAncia1.png)
 
 ![imagem do diagrama de sequência](https://github.com/AndreAndriotti/Kazotti/blob/main/Kazotti_DiagramaDeSequ%C3%AAncia2.png)
+
+### Caso de Uso: _Solicita Transporte_
+
+![imagem do diagrama de sequência] (https://github.com/AndreAndriotti/Kazotti/blob/main/diagramaSequencial_SolicitaTransporte.jpg)
