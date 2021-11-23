@@ -182,3 +182,5 @@ Funções: Armazena produtos e É Contido pelo fornecedor. <br/>
 ### Caso de Uso: _Solicita Transporte_
 
 ![imagem do diagrama de sequência](https://github.com/AndreAndriotti/Kazotti/blob/main/diagramaSequencial_SolicitaTransporte.jpg)
+
+![imagem do diagrama de sequência](https://github.com/AndreAndriotti/Kazotti/blob/main/diagramSequencialDetalhado.jpg)
